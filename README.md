@@ -1,4 +1,5 @@
-GitHub: <https://github.com/FarangizJ/shipfast-week2>
+GitHub:
+<https://github.com/FarangizJ/shipfast-week2>
 
 # Week 2 — Python for Data Engineering · ShipFast Logistics
 
