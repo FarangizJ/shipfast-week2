@@ -1,3 +1,5 @@
+GitHub: <https://github.com/FarangizJ/shipfast-week2>
+
 # Week 2 — Python for Data Engineering · ShipFast Logistics
 
 **Deadline: Sunday 20 December 2026, 23:59 (Tashkent time).** Submit on Datacademy.uz.
@@ -7,11 +9,13 @@
 **ShipFast** is a delivery aggregator in Uzbekistan and Kazakhstan. It doesn't own trucks: five
 partner carriers move the parcels, and ShipFast collects their data. Every morning the operations
 team asks the same questions:
+
 - Which carrier delivers on time?
 - How long does delivery really take?
 - How much revenue did each carrier bring, in US dollars?
 
 Nobody can answer them, because the data is a mess:
+
 - the shipment export mixes date formats, money formats and spellings;
 - the tracking devices send events in three time zones and sometimes send broken lines;
 - the exchange-rate API is unreliable.
@@ -22,7 +26,7 @@ answers.
 ## What you'll practise
 
 | Topic | Where |
-|---|---|
+| --- | --- |
 | Parsing real-world strings (money, dates, phones, weights) with clear rules and no guessing | T1–T3 |
 | pandas: cleaning, de-duplicating, joining, aggregating | T4, T6, T8 |
 | Reading many JSON-lines files and handling broken records | T5 |
@@ -77,7 +81,7 @@ python -m shipfast.main --data data --out out --api-url http://localhost:8000 --
 ## Suggested plan
 
 | Day | Work |
-|---|---|
+| --- | --- |
 | Mon | setup; read DATASET.md; T1–T3 |
 | Tue | T4 (the biggest task) |
 | Wed | T5, T6 |
@@ -89,6 +93,7 @@ python -m shipfast.main --data data --out out --api-url http://localhost:8000 --
 
 Your code is graded **automatically** by hidden tests, out of 100 points (the points of each task
 are in TASKS.md).
+
 - The hidden tests run your functions on a **different dataset** with the same rules. Code that
   only works on the data you see will fail. Write to the rules in DATASET.md, not to the data.
 - Every task is tested with correct inputs, so a bug in one task doesn't cost you the others.
