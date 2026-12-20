@@ -160,7 +160,7 @@ def clean_shipments(raw: pd.DataFrame, carriers: list[dict], cities: dict) -> tu
         })
 
     # --- build the two tables ------------------------------------------
-    clean = pd.DataFrame(records, columns=CLEAN_COLUMNS)
+    clean = pd.DataFrame(records, columns=CLEAN_COLUMNS, dtype=object)
     if len(records) > 0:
         clean["created_at"] = pd.to_datetime(clean["created_at"])
         clean["updated_at"] = pd.to_datetime(clean["updated_at"])
